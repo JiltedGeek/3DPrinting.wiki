@@ -1,4 +1,6 @@
-I copied these notes from Chris Riley to use in the future on my 3D printer setups. He also has a YT video on how to do this: https://www.youtube.com/watch?v=FzpBgEG_ksw&t=86s
+I copied these notes from Chris Riley to use in the future on my 3D printer setups (https://docs.google.com/document/d/1jdKg3TKKCgpyBypux3OFT3LXvJ86DEdELknuPJ74arU/edit). 
+
+He also has a YT video on how to do this: https://www.youtube.com/watch?v=FzpBgEG_ksw&t=86s
 
 Edit the default config:
 cd .octoprint
